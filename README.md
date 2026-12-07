@@ -1,4 +1,4 @@
-## Hi there 👋# HaulHonest
+# HaulHonest
 
 HaulHonest is a movers directory, live at https://haulhonest.com, built around one rule: every listing is checked against public FMCSA records before it goes up.
 
